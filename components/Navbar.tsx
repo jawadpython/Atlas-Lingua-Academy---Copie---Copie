@@ -20,10 +20,12 @@ const Navbar = () => {
   }, []);
 
   const navItems = [
-    { href: '#about', label: t('nav.about') },
-    { href: '#courses', label: t('nav.courses') },
-    { href: '#testimonials', label: t('nav.testimonials') },
-    { href: '#contact', label: t('nav.contact') },
+    { href: '#home', label: t('navbar.home') },
+    { href: '#about', label: t('navbar.about') },
+    { href: '#courses', label: t('navbar.courses') },
+    { href: '#corporate', label: t('navbar.corporate') },
+    { href: '#testimonials', label: t('navbar.testimonials') },
+    { href: '#contact', label: t('navbar.contact') },
   ];
 
   return (
@@ -33,7 +35,7 @@ const Navbar = () => {
       transition={{ duration: 0.6, ease: 'easeOut' }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-lg'
+          ? 'bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100'
           : 'bg-transparent'
       }`}
     >
@@ -45,20 +47,20 @@ const Navbar = () => {
             className="flex-shrink-0"
           >
             <Link href="/" className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-gradient-to-br from-vibrant-red to-red-600 rounded-xl flex items-center justify-center">
-                <span className="text-white font-bold text-xl">A</span>
+              <div className="w-12 h-12 bg-gradient-to-br from-aqua-accent to-cyan-500 rounded-2xl flex items-center justify-center shadow-lg">
+                <span className="text-white font-bold text-2xl">L</span>
               </div>
               <div className="hidden sm:block">
                 <h1 className="text-xl font-heading font-bold text-deep-navy">
-                  Atlas Lingua
+                  LinguaNova
                 </h1>
-                <p className="text-sm text-gray-600">Academy</p>
+                <p className="text-sm text-gray-600 font-medium">Institute</p>
               </div>
             </Link>
           </motion.div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-8">
             {navItems.map((item, index) => (
               <motion.div
                 key={item.href}
@@ -68,10 +70,10 @@ const Navbar = () => {
               >
                 <Link
                   href={item.href}
-                  className="text-gray-700 hover:text-vibrant-red font-medium transition-colors duration-200 relative group"
+                  className="text-gray-700 hover:text-aqua-accent font-medium transition-colors duration-200 relative group"
                 >
                   {item.label}
-                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-vibrant-red transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-aqua-accent transition-all duration-300 group-hover:w-full"></span>
                 </Link>
               </motion.div>
             ))}
@@ -110,7 +112,7 @@ const Navbar = () => {
                 href="#contact"
                 className="btn-primary"
               >
-                {t('nav.cta')}
+                {t('hero.joinNow')}
               </Link>
             </motion.div>
 
@@ -119,7 +121,7 @@ const Navbar = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-2 rounded-xl bg-white/80 backdrop-blur-sm border border-gray-200 hover:bg-white transition-all duration-200"
+              className="lg:hidden p-2 rounded-xl bg-white/80 backdrop-blur-sm border border-gray-200 hover:bg-white transition-all duration-200"
             >
               <motion.div
                 animate={{ rotate: isMobileMenuOpen ? 45 : 0 }}
@@ -141,7 +143,7 @@ const Navbar = () => {
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
               transition={{ duration: 0.3 }}
-              className="md:hidden bg-white/95 backdrop-blur-md rounded-2xl mt-4 shadow-xl border border-gray-200 overflow-hidden"
+              className="lg:hidden bg-white/95 backdrop-blur-md rounded-2xl mt-4 shadow-xl border border-gray-200 overflow-hidden"
             >
               <div className="px-6 py-4 space-y-4">
                 {navItems.map((item, index) => (
@@ -154,7 +156,7 @@ const Navbar = () => {
                     <Link
                       href={item.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-3 text-gray-700 hover:text-vibrant-red font-medium transition-colors duration-200"
+                      className="block py-3 text-gray-700 hover:text-aqua-accent font-medium transition-colors duration-200"
                     >
                       {item.label}
                     </Link>
@@ -171,7 +173,7 @@ const Navbar = () => {
                     onClick={() => setIsMobileMenuOpen(false)}
                     className="btn-primary w-full text-center block"
                   >
-                    {t('nav.cta')}
+                    {t('hero.joinNow')}
                   </Link>
                 </motion.div>
               </div>

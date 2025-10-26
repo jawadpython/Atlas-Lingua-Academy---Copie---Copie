@@ -1,193 +1,133 @@
 {
-  "nav": {
+  "navbar": {
+    "home": "Home",
     "about": "About",
     "courses": "Courses",
+    "corporate": "Corporate",
     "testimonials": "Testimonials",
-    "contact": "Contact",
-    "cta": "Get Started"
+    "contact": "Contact"
   },
   "hero": {
-    "badge": "Premium Language Learning",
-    "title": "Master Languages, Master Opportunities",
-    "subtitle": "Transform your career and personal growth with our expert-led language courses designed for professionals and ambitious learners.",
-    "cta": {
-      "primary": "Explore Courses",
-      "secondary": "Join Now"
-    },
-    "stats": {
-      "students": "Happy Students",
-      "languages": "Languages Taught",
-      "success": "Success Rate"
-    },
-    "scroll": "Scroll to explore"
+    "headline": "Speak the Future.",
+    "subtext": "Unlock global opportunities with LinguaNova's expert-led language programs.",
+    "exploreCourses": "Explore Courses",
+    "joinNow": "Join Now"
   },
   "about": {
-    "badge": "About Us",
-    "title": "Excellence in Language Education",
-    "description": "At Atlas Lingua Academy, we believe that language learning is more than just memorizing words and grammar rules. It's about opening doors to new opportunities, connecting with people from different cultures, and expanding your worldview. Our experienced instructors and innovative teaching methods ensure that every student achieves their language learning goals.",
-    "features": {
-      "experience": {
-        "title": "15+ Years Experience",
-        "description": "Decades of expertise in language education"
-      },
-      "experts": {
-        "title": "Native Instructors",
-        "description": "Learn from certified native speakers"
-      },
-      "method": {
-        "title": "Proven Methods",
-        "description": "Evidence-based teaching approaches"
-      }
-    },
-    "cta": "Learn More About Us"
+    "title": "About LinguaNova Institute",
+    "subtitle": "Empowering Professionals Through Language Excellence",
+    "description": "At LinguaNova Institute, we believe that effective communication is the cornerstone of professional success. Our innovative methodology combines cutting-edge teaching techniques with real-world business applications, ensuring our students not only learn languages but master the art of professional communication.",
+    "mission": "Our Mission",
+    "missionText": "To empower professionals and organizations through world-class language education that opens doors to global opportunities and drives career advancement.",
+    "values": "Our Values",
+    "valuesText": "Innovation, excellence, and personalized learning are at the heart of everything we do. We're committed to delivering transformative educational experiences that make a lasting impact.",
+    "methodology": "Our Methodology",
+    "methodologyText": "We use a unique blend of immersive learning, practical application, and cultural context to ensure rapid, lasting language acquisition tailored to professional needs."
   },
   "courses": {
-    "badge": "Our Courses",
-    "title": "Choose Your Language Journey",
-    "description": "Discover our comprehensive language programs designed to meet your specific needs, whether you're a beginner or looking to perfect your skills.",
+    "title": "Language Programs",
+    "subtitle": "Choose Your Path to Professional Excellence",
     "english": {
-      "title": "English Mastery",
-      "description": "Comprehensive English course covering all aspects from basic grammar to advanced business communication.",
-      "level": "All Levels",
-      "duration": "6 Months",
-      "price": "$299",
-      "features": {
-        "grammar": "Advanced Grammar",
-        "conversation": "Fluency Practice",
-        "business": "Business English",
-        "certification": "IELTS Preparation"
-      }
+      "title": "Business English",
+      "description": "Master professional communication in the global business language.",
+      "duration": "12 weeks",
+      "level": "All levels"
     },
     "french": {
-      "title": "French Excellence",
-      "description": "Master the language of love and diplomacy with our immersive French program.",
-      "level": "All Levels",
-      "duration": "8 Months",
-      "price": "$349",
-      "features": {
-        "grammar": "French Grammar",
-        "conversation": "Conversational French",
-        "culture": "French Culture",
-        "certification": "DELF Preparation"
-      }
+      "title": "French for Professionals",
+      "description": "Excel in French-speaking markets with confidence and cultural fluency.",
+      "duration": "10 weeks",
+      "level": "Beginner to Advanced"
     },
     "spanish": {
-      "title": "Spanish Fluency",
-      "description": "Learn one of the world's most spoken languages with our dynamic Spanish course.",
-      "level": "All Levels",
-      "duration": "6 Months",
-      "price": "$279",
-      "features": {
-        "grammar": "Spanish Grammar",
-        "conversation": "Speaking Practice",
-        "culture": "Latin Culture",
-        "certification": "DELE Preparation"
-      }
+      "title": "Spanish Business Communication",
+      "description": "Unlock opportunities in Spanish-speaking markets worldwide.",
+      "duration": "10 weeks",
+      "level": "All levels"
     },
+    "arabic": {
+      "title": "Arabic for Business",
+      "description": "Navigate Middle Eastern and North African markets with ease.",
+      "duration": "14 weeks",
+      "level": "Beginner to Intermediate"
+    },
+    "communication": {
+      "title": "Cross-Cultural Communication",
+      "description": "Master the art of effective communication across cultures.",
+      "duration": "8 weeks",
+      "level": "All levels"
+    },
+    "learnMore": "Learn More"
+  },
+  "corporate": {
+    "title": "Corporate Training Solutions",
+    "subtitle": "Elevate Your Team's Global Communication",
+    "description": "Transform your organization's communication capabilities with our customized corporate training programs. We design immersive language experiences that drive business results and foster cross-cultural understanding.",
     "features": {
-      "title": "What's Included"
+      "customized": "Customized Programs",
+      "customizedText": "Tailored curriculum designed around your industry and business objectives.",
+      "teamWorkshops": "Team Workshops",
+      "teamWorkshopsText": "Interactive group sessions that build team cohesion and communication skills.",
+      "culturalTraining": "Cultural Intelligence",
+      "culturalTrainingText": "Develop cultural awareness and sensitivity for global business success."
     },
-    "cta": "Start Learning",
-    "bottom": {
-      "title": "Ready to Start Your Language Journey?",
-      "description": "Join thousands of successful students who have transformed their careers and lives through language learning.",
-      "cta": "Get Started Today"
-    }
+    "requestProposal": "Request a Proposal"
   },
   "testimonials": {
-    "badge": "Success Stories",
-    "title": "What Our Students Say",
-    "description": "Hear from our successful students who have achieved their language learning goals and transformed their careers.",
-    "testimonial1": {
-      "name": "Sarah Johnson",
-      "role": "Marketing Director",
-      "company": "TechCorp",
-      "content": "The English course at Atlas Lingua Academy completely transformed my career. The instructors are amazing and the curriculum is perfectly structured for professionals."
-    },
-    "testimonial2": {
-      "name": "Ahmed Al-Rashid",
-      "role": "Business Analyst",
-      "company": "Global Finance",
-      "content": "I learned French in just 8 months and now I can confidently communicate with our international clients. The teaching methods are exceptional."
-    },
-    "testimonial3": {
-      "name": "Maria Rodriguez",
-      "role": "Project Manager",
-      "company": "Innovation Labs",
-      "content": "The Spanish course exceeded my expectations. The cultural immersion aspect made learning so much more engaging and effective."
-    },
-    "testimonial4": {
-      "name": "David Chen",
-      "role": "Software Engineer",
-      "company": "StartupXYZ",
-      "content": "Atlas Lingua Academy helped me achieve fluency in English, which opened doors to international opportunities I never thought possible."
-    },
+    "title": "Success Stories",
+    "subtitle": "Hear from Our Graduates",
     "stats": {
-      "satisfaction": "Student Satisfaction",
-      "students": "Graduates",
-      "languages": "Languages Available"
-    }
+      "satisfaction": "98%",
+      "satisfactionLabel": "Student Satisfaction",
+      "graduates": "800+",
+      "graduatesLabel": "Successful Graduates",
+      "instructors": "20+",
+      "instructorsLabel": "Expert Instructors"
+    },
+    "quotes": [
+      {
+        "text": "LinguaNova transformed my career. The business English program gave me the confidence to lead international projects.",
+        "author": "Sarah Chen",
+        "position": "Project Manager, TechCorp"
+      },
+      {
+        "text": "The French program exceeded my expectations. I now confidently negotiate with French clients.",
+        "author": "Ahmed Al-Rashid",
+        "position": "Sales Director, GlobalTrade"
+      },
+      {
+        "text": "Our team's communication improved dramatically after the corporate training. Highly recommended!",
+        "author": "Maria Rodriguez",
+        "position": "HR Director, InnovateCorp"
+      }
+    ]
   },
   "contact": {
-    "badge": "Get In Touch",
-    "title": "Ready to Start Learning?",
-    "description": "Contact us today to begin your language learning journey. Our team is here to help you choose the perfect course and answer any questions you may have.",
-    "info": {
-      "address": {
-        "title": "Visit Us",
-        "details": "123 Education Street, Rabat 10000, Morocco"
-      },
-      "phone": {
-        "title": "Call Us",
-        "details": "+212 5XX-XXX-XXX"
-      },
-      "email": {
-        "title": "Email Us",
-        "details": "info@atlaslingua.ma"
-      }
-    },
-    "map": {
-      "title": "Our Location",
-      "placeholder": "Interactive map will be displayed here"
-    },
+    "title": "Get Started Today",
+    "subtitle": "Ready to unlock your potential? Contact us to begin your language journey.",
     "form": {
-      "title": "Send us a Message",
-      "description": "Fill out the form below and we'll get back to you within 24 hours.",
       "name": "Full Name",
-      "namePlaceholder": "Enter your full name",
       "email": "Email Address",
-      "emailPlaceholder": "Enter your email address",
-      "phone": "Phone Number",
-      "phonePlaceholder": "Enter your phone number",
       "message": "Message",
-      "messagePlaceholder": "Tell us about your language learning goals...",
-      "submit": "Send Message",
-      "submitting": "Sending...",
-      "success": "Thank you! Your message has been sent successfully."
+      "send": "Send Message"
+    },
+    "info": {
+      "address": "123 Business District, Casablanca, Morocco",
+      "phone": "+212 5XX-XXXXXX",
+      "email": "info@linguanova.ma"
     }
   },
   "footer": {
-    "description": "Atlas Lingua Academy is committed to providing world-class language education that empowers students to achieve their personal and professional goals.",
-    "sections": {
-      "academy": "Academy",
-      "courses": "Courses",
-      "support": "Support"
-    },
+    "about": "About",
+    "courses": "Courses",
+    "support": "Support",
     "links": {
-      "about": "About Us",
-      "courses": "Our Courses",
+      "aboutUs": "About Us",
+      "courses": "All Courses",
       "testimonials": "Testimonials",
-      "contact": "Contact",
-      "english": "English",
-      "french": "French",
-      "spanish": "Spanish",
-      "german": "German",
-      "help": "Help Center",
-      "faq": "FAQ",
       "privacy": "Privacy Policy",
-      "terms": "Terms of Service",
-      "cookies": "Cookie Policy"
+      "terms": "Terms of Use"
     },
-    "copyright": "All rights reserved."
+    "copyright": "© 2025 LinguaNova Institute. All rights reserved."
   }
 }

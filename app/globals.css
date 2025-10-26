@@ -5,17 +5,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 
 :root {
-  /* Modern Premium Language Academy Variables */
-  --foreground-rgb: 26, 26, 46;
-  --background-start-rgb: 241, 241, 241;
+  /* LinguaNova Institute Brand Variables */
+  --foreground-rgb: 34, 34, 34;
+  --background-start-rgb: 249, 249, 249;
   --background-end-rgb: 255, 255, 255;
   
-  /* Brand Color System */
-  --deep-navy: #1A1A2E;
-  --midnight-blue: #16213E;
-  --cool-accent: #0F3460;
-  --vibrant-red: #E94560;
-  --light-bg: #F1F1F1;
+  /* LinguaNova Brand Color System */
+  --deep-navy: #0B132B;
+  --slate-blue: #1C2541;
+  --aqua-accent: #5BC0BE;
+  --off-white: #F9F9F9;
+  --dark-gray: #222222;
   
   /* Typography */
   --font-heading: 'Poppins', sans-serif;
@@ -61,8 +61,8 @@ html {
 }
 
 body {
-  color: rgb(var(--foreground-rgb));
-  background: var(--light-bg);
+  color: var(--dark-gray);
+  background: var(--off-white);
   font-family: var(--font-body);
   line-height: 1.6;
   overflow-x: hidden;
@@ -74,14 +74,14 @@ body {
 
 /* Dark mode styles */
 .dark {
-  --foreground-rgb: 241, 241, 241;
-  --background-start-rgb: 26, 26, 46;
-  --background-end-rgb: 22, 33, 62;
+  --foreground-rgb: 249, 249, 249;
+  --background-start-rgb: 11, 19, 43;
+  --background-end-rgb: 28, 37, 65;
 }
 
 .dark body {
-  background: linear-gradient(135deg, var(--deep-navy) 0%, var(--midnight-blue) 100%);
-  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(135deg, var(--deep-navy) 0%, var(--slate-blue) 100%);
+  color: var(--off-white);
 }
 
 /* Typography */
@@ -103,7 +103,7 @@ a:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 select:focus-visible {
-  outline: 2px solid var(--vibrant-red);
+  outline: 2px solid var(--aqua-accent);
   outline-offset: 2px;
   border-radius: var(--radius-sm);
 }
@@ -113,7 +113,7 @@ select:focus-visible {
   position: absolute;
   top: -40px;
   left: 6px;
-  background: var(--vibrant-red);
+  background: var(--aqua-accent);
   color: white;
   padding: 8px;
   text-decoration: none;
@@ -131,15 +131,15 @@ input:focus,
 textarea:focus,
 select:focus {
   outline: none;
-  border-color: var(--vibrant-red);
-  box-shadow: 0 0 0 3px rgba(233, 69, 96, 0.1);
+  border-color: var(--aqua-accent);
+  box-shadow: 0 0 0 3px rgba(91, 192, 190, 0.1);
   transition: all 0.2s ease;
 }
 
 /* High contrast mode support */
 @media (prefers-contrast: high) {
   :root {
-    --vibrant-red: #000000;
+    --aqua-accent: #000000;
     --deep-navy: #000000;
   }
 }
@@ -352,21 +352,21 @@ select:focus {
 
 /* Custom selection */
 ::selection {
-  background-color: var(--vibrant-red);
+  background-color: var(--aqua-accent);
   color: white;
 }
 
 /* Modern Component Styles */
 .btn-primary {
-  @apply bg-gradient-to-r from-vibrant-red to-red-600 text-white font-semibold px-8 py-4 rounded-2xl shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-vibrant-red focus:ring-offset-2;
+  @apply bg-gradient-to-r from-aqua-accent to-cyan-500 text-white font-semibold px-8 py-4 rounded-2xl shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-aqua-accent focus:ring-offset-2;
 }
 
 .btn-secondary {
-  @apply bg-gradient-to-r from-deep-navy to-midnight-blue text-white font-semibold px-8 py-4 rounded-2xl shadow-lg hover:from-midnight-blue hover:to-cool-accent hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-deep-navy focus:ring-offset-2;
+  @apply bg-gradient-to-r from-deep-navy to-slate-blue text-white font-semibold px-8 py-4 rounded-2xl shadow-lg hover:from-slate-blue hover:to-gray-700 hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-deep-navy focus:ring-offset-2;
 }
 
 .btn-outline {
-  @apply border-2 border-vibrant-red text-vibrant-red font-semibold px-8 py-4 rounded-2xl hover:bg-vibrant-red hover:text-white hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-vibrant-red focus:ring-offset-2;
+  @apply border-2 border-aqua-accent text-aqua-accent font-semibold px-8 py-4 rounded-2xl hover:bg-aqua-accent hover:text-white hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-aqua-accent focus:ring-offset-2;
 }
 
 .card {
@@ -378,11 +378,11 @@ select:focus {
 }
 
 .input-field {
-  @apply w-full px-6 py-4 border border-gray-300 rounded-xl focus:border-vibrant-red focus:ring-2 focus:ring-vibrant-red focus:ring-opacity-20 transition-all duration-200 bg-white;
+  @apply w-full px-6 py-4 border border-gray-300 rounded-xl focus:border-aqua-accent focus:ring-2 focus:ring-aqua-accent focus:ring-opacity-20 transition-all duration-200 bg-white;
 }
 
 .text-gradient {
-  @apply bg-gradient-to-r from-vibrant-red to-red-600 bg-clip-text text-transparent;
+  @apply bg-gradient-to-r from-aqua-accent to-cyan-500 bg-clip-text text-transparent;
 }
 
 /* Loading states */

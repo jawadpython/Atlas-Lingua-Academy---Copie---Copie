@@ -1,193 +1,133 @@
 {
-  "nav": {
+  "navbar": {
+    "home": "Accueil",
     "about": "À Propos",
     "courses": "Cours",
+    "corporate": "Entreprise",
     "testimonials": "Témoignages",
-    "contact": "Contact",
-    "cta": "Commencer"
+    "contact": "Contact"
   },
   "hero": {
-    "badge": "Apprentissage Linguistique Premium",
-    "title": "Maîtrisez les Langues, Maîtrisez les Opportunités",
-    "subtitle": "Transformez votre carrière et votre développement personnel avec nos cours de langues dirigés par des experts, conçus pour les professionnels et les apprenants ambitieux.",
-    "cta": {
-      "primary": "Explorer les Cours",
-      "secondary": "Rejoindre Maintenant"
-    },
-    "stats": {
-      "students": "Étudiants Satisfaits",
-      "languages": "Langues Enseignées",
-      "success": "Taux de Réussite"
-    },
-    "scroll": "Faites défiler pour explorer"
+    "headline": "Parlez l'Avenir.",
+    "subtext": "Débloquez des opportunités mondiales avec les programmes linguistiques experts de LinguaNova.",
+    "exploreCourses": "Explorer les Cours",
+    "joinNow": "Rejoignez-nous"
   },
   "about": {
-    "badge": "À Propos de Nous",
-    "title": "Excellence dans l'Éducation Linguistique",
-    "description": "Chez Atlas Lingua Academy, nous croyons que l'apprentissage des langues va au-delà de la mémorisation de mots et de règles de grammaire. Il s'agit d'ouvrir des portes vers de nouvelles opportunités, de se connecter avec des personnes de différentes cultures et d'élargir votre vision du monde. Nos instructeurs expérimentés et nos méthodes d'enseignement innovantes garantissent que chaque étudiant atteint ses objectifs d'apprentissage linguistique.",
-    "features": {
-      "experience": {
-        "title": "15+ Ans d'Expérience",
-        "description": "Des décennies d'expertise en éducation linguistique"
-      },
-      "experts": {
-        "title": "Instructeurs Natifs",
-        "description": "Apprenez avec des locuteurs natifs certifiés"
-      },
-      "method": {
-        "title": "Méthodes Éprouvées",
-        "description": "Approches pédagogiques basées sur des preuves"
-      }
-    },
-    "cta": "En Savoir Plus sur Nous"
+    "title": "À Propos de LinguaNova Institute",
+    "subtitle": "Autonomiser les Professionnels par l'Excellence Linguistique",
+    "description": "Chez LinguaNova Institute, nous croyons que la communication efficace est la pierre angulaire du succès professionnel. Notre méthodologie innovante combine des techniques d'enseignement de pointe avec des applications commerciales réelles, garantissant que nos étudiants apprennent non seulement les langues mais maîtrisent l'art de la communication professionnelle.",
+    "mission": "Notre Mission",
+    "missionText": "Autonomiser les professionnels et les organisations grâce à une éducation linguistique de classe mondiale qui ouvre les portes aux opportunités mondiales et stimule l'avancement de carrière.",
+    "values": "Nos Valeurs",
+    "valuesText": "L'innovation, l'excellence et l'apprentissage personnalisé sont au cœur de tout ce que nous faisons. Nous nous engageons à offrir des expériences éducatives transformatrices qui ont un impact durable.",
+    "methodology": "Notre Méthodologie",
+    "methodologyText": "Nous utilisons un mélange unique d'apprentissage immersif, d'application pratique et de contexte culturel pour assurer une acquisition linguistique rapide et durable adaptée aux besoins professionnels."
   },
   "courses": {
-    "badge": "Nos Cours",
-    "title": "Choisissez Votre Parcours Linguistique",
-    "description": "Découvrez nos programmes linguistiques complets conçus pour répondre à vos besoins spécifiques, que vous soyez débutant ou que vous souhaitiez perfectionner vos compétences.",
+    "title": "Programmes Linguistiques",
+    "subtitle": "Choisissez Votre Chemin vers l'Excellence Professionnelle",
     "english": {
-      "title": "Maîtrise de l'Anglais",
-      "description": "Cours d'anglais complet couvrant tous les aspects de la grammaire de base à la communication d'entreprise avancée.",
-      "level": "Tous Niveaux",
-      "duration": "6 Mois",
-      "price": "299€",
-      "features": {
-        "grammar": "Grammaire Avancée",
-        "conversation": "Pratique de Fluence",
-        "business": "Anglais des Affaires",
-        "certification": "Préparation IELTS"
-      }
+      "title": "Anglais des Affaires",
+      "description": "Maîtrisez la communication professionnelle dans la langue des affaires mondiales.",
+      "duration": "12 semaines",
+      "level": "Tous niveaux"
     },
     "french": {
-      "title": "Excellence Française",
-      "description": "Maîtrisez la langue de l'amour et de la diplomatie avec notre programme français immersif.",
-      "level": "Tous Niveaux",
-      "duration": "8 Mois",
-      "price": "349€",
-      "features": {
-        "grammar": "Grammaire Française",
-        "conversation": "Français Conversationnel",
-        "culture": "Culture Française",
-        "certification": "Préparation DELF"
-      }
+      "title": "Français pour Professionnels",
+      "description": "Excellez sur les marchés francophones avec confiance et fluidité culturelle.",
+      "duration": "10 semaines",
+      "level": "Débutant à Avancé"
     },
     "spanish": {
-      "title": "Fluence Espagnole",
-      "description": "Apprenez l'une des langues les plus parlées au monde avec notre cours d'espagnol dynamique.",
-      "level": "Tous Niveaux",
-      "duration": "6 Mois",
-      "price": "279€",
-      "features": {
-        "grammar": "Grammaire Espagnole",
-        "conversation": "Pratique Orale",
-        "culture": "Culture Latine",
-        "certification": "Préparation DELE"
-      }
+      "title": "Communication d'Affaires en Espagnol",
+      "description": "Débloquez des opportunités sur les marchés hispanophones du monde entier.",
+      "duration": "10 semaines",
+      "level": "Tous niveaux"
     },
+    "arabic": {
+      "title": "Arabe des Affaires",
+      "description": "Naviguez facilement sur les marchés du Moyen-Orient et d'Afrique du Nord.",
+      "duration": "14 semaines",
+      "level": "Débutant à Intermédiaire"
+    },
+    "communication": {
+      "title": "Communication Interculturelle",
+      "description": "Maîtrisez l'art de la communication efficace entre les cultures.",
+      "duration": "8 semaines",
+      "level": "Tous niveaux"
+    },
+    "learnMore": "En Savoir Plus"
+  },
+  "corporate": {
+    "title": "Solutions de Formation d'Entreprise",
+    "subtitle": "Élevez la Communication Mondiale de Votre Équipe",
+    "description": "Transformez les capacités de communication de votre organisation avec nos programmes de formation d'entreprise personnalisés. Nous concevons des expériences linguistiques immersives qui génèrent des résultats commerciaux et favorisent la compréhension interculturelle.",
     "features": {
-      "title": "Ce qui est Inclus"
+      "customized": "Programmes Personnalisés",
+      "customizedText": "Curriculum sur mesure conçu autour de votre secteur et de vos objectifs commerciaux.",
+      "teamWorkshops": "Ateliers d'Équipe",
+      "teamWorkshopsText": "Sessions de groupe interactives qui renforcent la cohésion d'équipe et les compétences de communication.",
+      "culturalTraining": "Intelligence Culturelle",
+      "culturalTrainingText": "Développez la sensibilisation et la sensibilité culturelles pour le succès commercial mondial."
     },
-    "cta": "Commencer l'Apprentissage",
-    "bottom": {
-      "title": "Prêt à Commencer Votre Parcours Linguistique ?",
-      "description": "Rejoignez des milliers d'étudiants qui ont transformé leur carrière et leur vie grâce à l'apprentissage des langues.",
-      "cta": "Commencer Aujourd'hui"
-    }
+    "requestProposal": "Demander un Devis"
   },
   "testimonials": {
-    "badge": "Histoires de Succès",
-    "title": "Ce que Disent Nos Étudiants",
-    "description": "Écoutez nos étudiants qui ont atteint leurs objectifs d'apprentissage linguistique et transformé leur carrière.",
-    "testimonial1": {
-      "name": "Sarah Johnson",
-      "role": "Directrice Marketing",
-      "company": "TechCorp",
-      "content": "Le cours d'anglais à Atlas Lingua Academy a complètement transformé ma carrière. Les instructeurs sont formidables et le programme est parfaitement structuré pour les professionnels."
-    },
-    "testimonial2": {
-      "name": "Ahmed Al-Rashid",
-      "role": "Analyste d'Affaires",
-      "company": "Global Finance",
-      "content": "J'ai appris le français en seulement 8 mois et maintenant je peux communiquer en toute confiance avec nos clients internationaux. Les méthodes d'enseignement sont exceptionnelles."
-    },
-    "testimonial3": {
-      "name": "Maria Rodriguez",
-      "role": "Chef de Projet",
-      "company": "Innovation Labs",
-      "content": "Le cours d'espagnol a dépassé mes attentes. L'aspect immersion culturelle a rendu l'apprentissage tellement plus engageant et efficace."
-    },
-    "testimonial4": {
-      "name": "David Chen",
-      "role": "Ingénieur Logiciel",
-      "company": "StartupXYZ",
-      "content": "Atlas Lingua Academy m'a aidé à atteindre la fluidité en anglais, ce qui a ouvert des portes vers des opportunités internationales que je n'aurais jamais pensé possibles."
-    },
+    "title": "Histoires de Succès",
+    "subtitle": "Écoutez Nos Diplômés",
     "stats": {
-      "satisfaction": "Satisfaction Étudiants",
-      "students": "Diplômés",
-      "languages": "Langues Disponibles"
-    }
+      "satisfaction": "98%",
+      "satisfactionLabel": "Satisfaction Étudiante",
+      "graduates": "800+",
+      "graduatesLabel": "Diplômés Réussis",
+      "instructors": "20+",
+      "instructorsLabel": "Instructeurs Experts"
+    },
+    "quotes": [
+      {
+        "text": "LinguaNova a transformé ma carrière. Le programme d'anglais des affaires m'a donné la confiance pour diriger des projets internationaux.",
+        "author": "Sarah Chen",
+        "position": "Chef de Projet, TechCorp"
+      },
+      {
+        "text": "Le programme de français a dépassé mes attentes. Je négocie maintenant avec confiance avec les clients français.",
+        "author": "Ahmed Al-Rashid",
+        "position": "Directeur des Ventes, GlobalTrade"
+      },
+      {
+        "text": "La communication de notre équipe s'est considérablement améliorée après la formation d'entreprise. Hautement recommandé !",
+        "author": "Maria Rodriguez",
+        "position": "Directrice RH, InnovateCorp"
+      }
+    ]
   },
   "contact": {
-    "badge": "Contactez-Nous",
-    "title": "Prêt à Commencer l'Apprentissage ?",
-    "description": "Contactez-nous aujourd'hui pour commencer votre parcours d'apprentissage linguistique. Notre équipe est là pour vous aider à choisir le cours parfait et répondre à toutes vos questions.",
-    "info": {
-      "address": {
-        "title": "Visitez-Nous",
-        "details": "123 Rue de l'Éducation, Rabat 10000, Maroc"
-      },
-      "phone": {
-        "title": "Appelez-Nous",
-        "details": "+212 5XX-XXX-XXX"
-      },
-      "email": {
-        "title": "Écrivez-Nous",
-        "details": "info@atlaslingua.ma"
-      }
-    },
-    "map": {
-      "title": "Notre Localisation",
-      "placeholder": "Carte interactive sera affichée ici"
-    },
+    "title": "Commencez Aujourd'hui",
+    "subtitle": "Prêt à débloquer votre potentiel ? Contactez-nous pour commencer votre parcours linguistique.",
     "form": {
-      "title": "Envoyez-nous un Message",
-      "description": "Remplissez le formulaire ci-dessous et nous vous répondrons dans les 24 heures.",
       "name": "Nom Complet",
-      "namePlaceholder": "Entrez votre nom complet",
       "email": "Adresse Email",
-      "emailPlaceholder": "Entrez votre adresse email",
-      "phone": "Numéro de Téléphone",
-      "phonePlaceholder": "Entrez votre numéro de téléphone",
       "message": "Message",
-      "messagePlaceholder": "Parlez-nous de vos objectifs d'apprentissage linguistique...",
-      "submit": "Envoyer le Message",
-      "submitting": "Envoi en cours...",
-      "success": "Merci ! Votre message a été envoyé avec succès."
+      "send": "Envoyer le Message"
+    },
+    "info": {
+      "address": "123 Quartier des Affaires, Casablanca, Maroc",
+      "phone": "+212 5XX-XXXXXX",
+      "email": "info@linguanova.ma"
     }
   },
   "footer": {
-    "description": "Atlas Lingua Academy s'engage à fournir une éducation linguistique de classe mondiale qui permet aux étudiants d'atteindre leurs objectifs personnels et professionnels.",
-    "sections": {
-      "academy": "Académie",
-      "courses": "Cours",
-      "support": "Support"
-    },
+    "about": "À Propos",
+    "courses": "Cours",
+    "support": "Support",
     "links": {
-      "about": "À Propos",
-      "courses": "Nos Cours",
+      "aboutUs": "À Propos de Nous",
+      "courses": "Tous les Cours",
       "testimonials": "Témoignages",
-      "contact": "Contact",
-      "english": "Anglais",
-      "french": "Français",
-      "spanish": "Espagnol",
-      "german": "Allemand",
-      "help": "Centre d'Aide",
-      "faq": "FAQ",
       "privacy": "Politique de Confidentialité",
-      "terms": "Conditions d'Utilisation",
-      "cookies": "Politique des Cookies"
+      "terms": "Conditions d'Utilisation"
     },
-    "copyright": "Tous droits réservés."
+    "copyright": "© 2025 LinguaNova Institute. Tous droits réservés."
   }
 }

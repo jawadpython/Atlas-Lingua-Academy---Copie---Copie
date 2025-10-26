@@ -1,238 +1,224 @@
 'use client';
 
-import React, { useRef, useState, useEffect } from 'react';
-import { motion, useInView } from 'framer-motion';
+import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const Testimonials = () => {
   const { t } = useLanguage();
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const [currentTestimonial, setCurrentTestimonial] = useState(0);
 
-const testimonials = [
-  {
-    id: 1,
-      name: t('testimonials.testimonial1.name'),
-      role: t('testimonials.testimonial1.role'),
-      company: t('testimonials.testimonial1.company'),
-      content: t('testimonials.testimonial1.content'),
-    rating: 5,
-      image: '/api/placeholder/80/80',
-  },
-  {
-    id: 2,
-      name: t('testimonials.testimonial2.name'),
-      role: t('testimonials.testimonial2.role'),
-      company: t('testimonials.testimonial2.company'),
-      content: t('testimonials.testimonial2.content'),
-    rating: 5,
-      image: '/api/placeholder/80/80',
-  },
-  {
-    id: 3,
-      name: t('testimonials.testimonial3.name'),
-      role: t('testimonials.testimonial3.role'),
-      company: t('testimonials.testimonial3.company'),
-      content: t('testimonials.testimonial3.content'),
-      rating: 5,
-      image: '/api/placeholder/80/80',
+  const testimonials = [
+    {
+      text: t('testimonials.quotes.0.text'),
+      author: t('testimonials.quotes.0.author'),
+      position: t('testimonials.quotes.0.position')
     },
     {
-      id: 4,
-      name: t('testimonials.testimonial4.name'),
-      role: t('testimonials.testimonial4.role'),
-      company: t('testimonials.testimonial4.company'),
-      content: t('testimonials.testimonial4.content'),
-    rating: 5,
-      image: '/api/placeholder/80/80',
-  },
-];
+      text: t('testimonials.quotes.1.text'),
+      author: t('testimonials.quotes.1.author'),
+      position: t('testimonials.quotes.1.position')
+    },
+    {
+      text: t('testimonials.quotes.2.text'),
+      author: t('testimonials.quotes.2.author'),
+      position: t('testimonials.quotes.2.position')
+    }
+  ];
 
-  // Auto-rotate testimonials
+  const stats = [
+    {
+      value: t('testimonials.stats.satisfaction'),
+      label: t('testimonials.stats.satisfactionLabel'),
+      icon: '⭐'
+    },
+    {
+      value: t('testimonials.stats.graduates'),
+      label: t('testimonials.stats.graduatesLabel'),
+      icon: '🎓'
+    },
+    {
+      value: t('testimonials.stats.instructors'),
+      label: t('testimonials.stats.instructorsLabel'),
+      icon: '👨‍🏫'
+    }
+  ];
+
   useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % testimonials.length);
+    const timer = setInterval(() => {
+      setCurrentTestimonial((prev) => (prev + 1) % testimonials.length);
     }, 5000);
-    return () => clearInterval(interval);
+
+    return () => clearInterval(timer);
   }, [testimonials.length]);
 
-  const nextTestimonial = () => {
-    setCurrentIndex((prev) => (prev + 1) % testimonials.length);
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.2
+      }
+    }
   };
 
-  const prevTestimonial = () => {
-    setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
+  const itemVariants = {
+    hidden: { opacity: 0, y: 30 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.6 }
+    }
   };
 
   return (
-    <section id="testimonials" ref={ref} className="py-20 bg-gradient-to-br from-light-bg to-white">
+    <section id="testimonials" className="py-20 bg-gradient-to-br from-deep-navy to-slate-blue">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
+        {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-          transition={{ duration: 0.8, ease: 'easeOut' }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          {/* Badge */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="inline-flex items-center px-4 py-2 rounded-full bg-vibrant-red/10 text-vibrant-red text-sm font-medium mb-6"
-          >
-            <span className="w-2 h-2 bg-vibrant-red rounded-full mr-2"></span>
-            {t('testimonials.badge')}
-          </motion.div>
-
-          {/* Title */}
-          <h2 className="text-4xl sm:text-5xl font-heading font-bold text-deep-navy mb-6">
+          <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-4">
             {t('testimonials.title')}
           </h2>
-
-          {/* Description */}
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            {t('testimonials.description')}
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            {t('testimonials.subtitle')}
           </p>
         </motion.div>
 
-        {/* Testimonials Slider */}
+        {/* Stats */}
         <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          className="relative"
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16"
         >
-          {/* Main Testimonial Card */}
-          <div className="relative max-w-4xl mx-auto">
+          {stats.map((stat, index) => (
             <motion.div
-              key={currentIndex}
-              initial={{ opacity: 0, x: 50 }}
-              animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: -50 }}
-              transition={{ duration: 0.5 }}
-              className="bg-white rounded-3xl shadow-2xl p-8 md:p-12 relative overflow-hidden"
+              key={index}
+              variants={itemVariants}
+              whileHover={{ scale: 1.05 }}
+              className="text-center bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20"
             >
-              {/* Background Pattern */}
-              <div className="absolute inset-0 opacity-5">
-                <div className="absolute inset-0 bg-repeat" style={{backgroundImage: "url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23E94560\" fill-opacity=\"0.1\"%3E%3Ccircle cx=\"30\" cy=\"30\" r=\"4\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')"}}></div>
+              <div className="text-4xl mb-4">{stat.icon}</div>
+              <div className="text-4xl md:text-5xl font-bold text-aqua-accent mb-2">
+                {stat.value}
               </div>
-
-              {/* Quote Icon */}
-              <div className="absolute top-8 right-8 w-16 h-16 bg-vibrant-red/10 rounded-full flex items-center justify-center">
-                <svg className="w-8 h-8 text-vibrant-red" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z"/>
-                </svg>
-              </div>
-
-              <div className="relative z-10">
-                {/* Rating */}
-                <div className="flex items-center space-x-1 mb-6">
-                  {[...Array(testimonials[currentIndex].rating)].map((_, i) => (
-                    <motion.svg
-                      key={i}
-                      initial={{ opacity: 0, scale: 0 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ duration: 0.3, delay: i * 0.1 }}
-                      className="w-6 h-6 text-yellow-400"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                    </motion.svg>
-                  ))}
-                </div>
-
-                {/* Content */}
-                <blockquote className="text-xl md:text-2xl text-gray-700 leading-relaxed mb-8 font-medium">
-                  &ldquo;{testimonials[currentIndex].content}&rdquo;
-                </blockquote>
-
-                {/* Author */}
-                <div className="flex items-center space-x-4">
-                  <div className="w-16 h-16 bg-gradient-to-br from-vibrant-red to-red-600 rounded-full flex items-center justify-center text-white font-bold text-xl">
-                    {testimonials[currentIndex].name.charAt(0)}
-                  </div>
-                  <div>
-                    <h4 className="text-lg font-heading font-semibold text-deep-navy">
-                      {testimonials[currentIndex].name}
-                    </h4>
-                    <p className="text-gray-600">
-                      {testimonials[currentIndex].role} at {testimonials[currentIndex].company}
-                    </p>
-                  </div>
-                </div>
+              <div className="text-gray-300 text-lg font-medium">
+                {stat.label}
               </div>
             </motion.div>
+          ))}
+        </motion.div>
 
-            {/* Navigation Arrows */}
-            <motion.button
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
-              onClick={prevTestimonial}
-              className="absolute left-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-deep-navy hover:bg-vibrant-red hover:text-white transition-all duration-300"
-            >
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-              </svg>
-            </motion.button>
-
-            <motion.button
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
-              onClick={nextTestimonial}
-              className="absolute right-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-deep-navy hover:bg-vibrant-red hover:text-white transition-all duration-300"
-            >
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-              </svg>
-            </motion.button>
+        {/* Testimonials Carousel */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="relative"
+        >
+          <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 md:p-12 border border-white/20 min-h-[300px] flex items-center">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={currentTestimonial}
+                initial={{ opacity: 0, x: 50 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: -50 }}
+                transition={{ duration: 0.5 }}
+                className="text-center max-w-4xl mx-auto"
+              >
+                <div className="text-6xl text-aqua-accent mb-6">&ldquo;</div>
+                <blockquote className="text-xl md:text-2xl text-white leading-relaxed mb-8 font-medium">
+                  {testimonials[currentTestimonial]?.text}
+                </blockquote>
+                <div className="flex items-center justify-center space-x-4">
+                  <div className="w-16 h-16 bg-gradient-to-br from-aqua-accent to-cyan-500 rounded-full flex items-center justify-center">
+                    <span className="text-white font-bold text-xl">
+                      {testimonials[currentTestimonial]?.author?.charAt(0)}
+                    </span>
+                  </div>
+                  <div className="text-left">
+                    <div className="text-white font-semibold text-lg">
+                      {testimonials[currentTestimonial]?.author}
+                    </div>
+                    <div className="text-gray-300">
+                      {testimonials[currentTestimonial]?.position}
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            </AnimatePresence>
           </div>
 
-          {/* Dots Indicator */}
-          <div className="flex justify-center space-x-3 mt-8">
+          {/* Navigation Dots */}
+          <div className="flex justify-center space-x-2 mt-8">
             {testimonials.map((_, index) => (
-              <motion.button
+              <button
                 key={index}
-                whileHover={{ scale: 1.2 }}
-                whileTap={{ scale: 0.8 }}
-                onClick={() => setCurrentIndex(index)}
+                onClick={() => setCurrentTestimonial(index)}
                 className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                  index === currentIndex 
-                    ? 'bg-vibrant-red scale-125'
-                    : 'bg-gray-300 hover:bg-gray-400'
+                  index === currentTestimonial
+                    ? 'bg-aqua-accent scale-125'
+                    : 'bg-white/30 hover:bg-white/50'
                 }`}
               />
             ))}
           </div>
         </motion.div>
 
-        {/* Stats Section */}
+        {/* Additional Testimonials Grid */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-          className="mt-20 grid grid-cols-1 sm:grid-cols-3 gap-8"
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16"
         >
           {[
-            { number: '98%', label: t('testimonials.stats.satisfaction') },
-            { number: '500+', label: t('testimonials.stats.students') },
-            { number: '15+', label: t('testimonials.stats.languages') },
-          ].map((stat, index) => (
+            {
+              quote: "The best language institute in Casablanca. Professional, effective, and results-driven.",
+              author: "Fatima Alami",
+              position: "Marketing Director"
+            },
+            {
+              quote: "LinguaNova transformed our team's communication skills. Highly recommended for corporate training.",
+              author: "Omar Benali",
+              position: "CEO, TechStart"
+            },
+            {
+              quote: "Outstanding instructors and innovative teaching methods. I achieved fluency in just 6 months.",
+              author: "Aicha Mansouri",
+              position: "Project Manager"
+            }
+          ].map((testimonial, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
-              transition={{ duration: 0.6, delay: 0.7 + index * 0.1 }}
-              className="text-center p-8 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300"
+              variants={itemVariants}
+              whileHover={{ y: -5 }}
+              className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20"
             >
-              <div className="text-4xl font-heading font-bold text-vibrant-red mb-2">
-                {stat.number}
-            </div>
-              <div className="text-gray-600 font-medium">
-                {stat.label}
-          </div>
+              <div className="text-aqua-accent text-2xl mb-4">&ldquo;</div>
+              <p className="text-gray-300 mb-4 leading-relaxed">
+                {testimonial.quote}
+              </p>
+              <div className="flex items-center space-x-3">
+                <div className="w-10 h-10 bg-aqua-accent rounded-full flex items-center justify-center">
+                  <span className="text-white font-bold text-sm">
+                    {testimonial.author.charAt(0)}
+                  </span>
+                </div>
+                <div>
+                  <div className="text-white font-semibold">{testimonial.author}</div>
+                  <div className="text-gray-400 text-sm">{testimonial.position}</div>
+                </div>
+              </div>
             </motion.div>
           ))}
         </motion.div>

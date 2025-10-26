@@ -3,18 +3,18 @@ import "./globals.css";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 
 export const metadata: Metadata = {
-  title: "Atlas Lingua Academy – Master Languages, Master Opportunities",
-  description: "Professional language training for adults and organizations in Rabat, Morocco. Master English, French, and Spanish with our expert instructors.",
-  keywords: "language academy, English courses, French courses, Spanish courses, Rabat, Morocco, professional training, language learning",
-  authors: [{ name: "Atlas Lingua Academy" }],
-  creator: "Atlas Lingua Academy",
-  publisher: "Atlas Lingua Academy",
+  title: "LinguaNova Institute – Speak the Future",
+  description: "Empower professionals and organizations through world-class language education in Casablanca, Morocco. Expert-led programs in English, French, Spanish, Arabic, and cross-cultural communication.",
+  keywords: "language institute, professional language training, corporate training, English courses, French courses, Spanish courses, Arabic courses, Casablanca, Morocco, business communication, cross-cultural training",
+  authors: [{ name: "LinguaNova Institute" }],
+  creator: "LinguaNova Institute",
+  publisher: "LinguaNova Institute",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://atlaslingua.ma'),
+  metadataBase: new URL('https://linguanova.ma'),
   alternates: {
     canonical: '/',
     languages: {
@@ -23,16 +23,16 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Atlas Lingua Academy – Master Languages, Master Opportunities",
-    description: "Professional language training for adults and organizations in Rabat, Morocco.",
-    url: 'https://atlaslingua.ma',
-    siteName: 'Atlas Lingua Academy',
+    title: "LinguaNova Institute – Speak the Future",
+    description: "Empower professionals and organizations through world-class language education in Casablanca, Morocco.",
+    url: 'https://linguanova.ma',
+    siteName: 'LinguaNova Institute',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Atlas Lingua Academy - Language Learning',
+        alt: 'LinguaNova Institute - Professional Language Education',
       },
     ],
     locale: 'en_US',
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Atlas Lingua Academy – Master Languages, Master Opportunities",
-    description: "Professional language training for adults and organizations in Rabat, Morocco.",
+    title: "LinguaNova Institute – Speak the Future",
+    description: "Empower professionals and organizations through world-class language education in Casablanca, Morocco.",
     images: ['/og-image.jpg'],
   },
   robots: {
